@@ -1,0 +1,39 @@
+Tên trang trên tab: Len Ấm Tay - Đồ len đan tay cho sinh viên
+
+== Phần đầu trang ==
+Logo (liên kết về index.html): Len Ấm Tay
+Thanh điều hướng, ba liên kết: Sản phẩm (#san-pham) | Cách giặt len (#giat-len) | Liên hệ (#lien-he)
+Nút giỏ hàng (liên kết https://example.com/gio-hang): Giỏ hàng (1)
+
+== Nội dung chính ==
+Tiêu đề của trang: Đồ len đan tay cho mùa lạnh ở trường
+Đoạn giới thiệu: Mỗi món đan trong 2 đến 5 ngày. Nhận đan theo số đo, giao miễn phí trong ký túc xá.
+
+== Mục "Đồ len mới đan" (id san-pham) ==
+Sáu thẻ sản phẩm, theo thứ tự; mỗi thẻ: ảnh (480 x 360), nhãn "Mới" nếu có, tên sản phẩm, giá.
+1. Ảnh images/khan-len.png, chữ thay thế: Khăn len màu đỏ gạch có tua ở một đầu | nhãn Mới | Khăn len đỏ gạch | 189.000 đồng
+2. Ảnh images/mu-len.png, chữ thay thế: Mũ len xanh dương có quả bông màu kem | Mũ len quả bông | 149.000 đồng
+3. Ảnh images/gang-tay-len.png, chữ thay thế: Đôi găng tay len màu vàng nghệ | Găng tay len | 99.000 đồng
+4. Ảnh images/tat-len.png, chữ thay thế: Tất len cổ cao màu xanh rêu có sọc kem | nhãn Mới | Tất len cổ cao | 69.000 đồng
+5. Ảnh images/moc-khoa-len.png, chữ thay thế: Móc khóa len hình tròn màu hồng đậm | Móc khóa len tròn | 35.000 đồng
+6. Ảnh images/ao-gile-len.png, chữ thay thế: Áo gile len màu tím không tay | Áo gile len | 329.000 đồng
+
+== Chân trang ==
+Ba cột:
+Cột 1 (id gioi-thieu), tiêu đề: Len Ấm Tay
+  Ba bạn sinh viên đan len vào buổi tối, bán qua trang này từ năm 2025.
+Cột 2 (id giat-len), tiêu đề: Cách giặt len
+  Danh sách không thứ tự:
+  Giặt tay bằng nước lạnh.
+  Không vắt mạnh, phơi nằm ngang.
+  Không dùng chất tẩy.
+Cột 3 (id lien-he), tiêu đề: Liên hệ
+  Điện thoại: 0905 112 233
+  Liên kết (https://example.com/nhan-tin): Nhắn tin đặt đan theo số đo
+Dòng cuối chân trang: Sản phẩm đan tay nên màu có thể lệch đôi chút so với ảnh.
+
+== Phần mở rộng (tùy chọn, mục 6 của đề) ==
+Ba cam kết, đặt ngay sau đoạn giới thiệu, trước mục "Đồ len mới đan":
+Giao trong ngày ở ký túc xá
+Đổi trong 7 ngày nếu không vừa
+Len mềm, không gây ngứa
